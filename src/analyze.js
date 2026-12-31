@@ -214,7 +214,6 @@
               points,
               turn,
               han: hule.yiman ? 0 : hule.count,
-              dealer: round.ju, // この局の親の席
               fu: hule.yiman ? 0 : hule.fu,
               yakuman: hule.yiman ? hule.count : 0,
               yaku: yaku.join("、"),
